@@ -1,0 +1,6 @@
+{
+  "name": "Shopon's Classroom",
+  "description": "Online learning platform, structured academic courses, live exams, and student performance portal from Rajshahi, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
